@@ -28,7 +28,7 @@ class Program
         IntPtr dev = zkfp2.OpenDevice(0);
 
         if (dev == IntPtr.Zero)
-        {
+        { 
             Console.WriteLine("Failed to open device");
             zkfp2.Terminate();
             return;
